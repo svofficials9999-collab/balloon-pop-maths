@@ -168,6 +168,7 @@ jobs:
                   assert len(merged)==len(old)+58,'Dec07 must add exactly58 IDs per codec'
               current=json.loads((site/'gkdaily/content/latest.json').read_text())
               assert current['edition_date']=='2026-12-07' and 'tts_audio_asr_qc_pass' in current['status'],'Dec07 gates failed'
+              prior={name:json.loads((site/'learn/audio'/name).read_text()) for name in ['index.json','index_m.json']}
               with zipfile.ZipFile(found['dec08']) as z:z.extractall(site)
               for name,old in prior.items():
                   merged=json.loads((site/'learn/audio'/name).read_text())
