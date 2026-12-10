@@ -33,7 +33,7 @@ jobs:
           python3 - <<'PY'
           import pathlib,zipfile,hashlib,os,shutil
           root=pathlib.Path('.')
-          expected={'kit':'e6665f547f728c7ace047db181d93ee706d4feb9c61e8b9487ae4c0ce25742c3','overlay':'657ceabab2839cfd668be8d5621298d29429e159c4fe793ae5c2729ac702115c','nov9':'0ece8c1bff1a64d1c0bd291f79183c05850d04ce3254d78ab3f451024868dbe9','nov10':'31f1eec306960b685599fa0cd1f4850511836dc15b094c5b17522fe8f48e64e2','nov10schema':'847e907cad21cfb9350653b7504ac0918a81e061d00cf57bfef351133e838370','nov11':'423a7aa0085b435929c4ca885492a8f198e2847b8f740e1cc594f18dd3e44709','nov14':'985d05726ea11b27477f2ba0941078fd0cf122296675db1db216fa71624c2d06','nov15':'a33fc8812df7f17d74bf8cbc84bd923b1f0ec2636df27809855ca668ea1cf4d8','nov29':'a71d682f604bc00bdcbcd7c6ed1279a3bae5526ac994c9fa22c737c580ffbe8d','nov30':'6297c5910c13335d22a9d7c9760c56ce38f9ea36154372533518af8d8b4155a3','dec01':'8e6155b45740e53cef9c21a29a82f6d581d3a9492c883e79499974e1b1946f5a','dec02':'98694ee530eb1708d86e92f1c6516189d0414033cf0a136d9a846878c02e558b','dec03':'83bb97b1a8bfff550d69547fcbb765eddbb0ab09b2083694c63dea951527faba','prune':'e2fb2d01f410c32668a1b388e8e3627717b273c2e3e205f09bbef485bac24e72','dec04':'3acb5190d40157418a639fe4629d1ff78014ac2aa7aa3a7a6cb59f4c1f966ba3','dec05':'336ad0748bf74b3b37ea3106b2e5de09c21a45c87009ab80585e626b15384f55','dec06':'be605473fbafac7b589e84174f6eb32d6277290072208074ddb448ffd271906d','dec07':'691c3c30fb05d71b876787577ee0f815aabeef1fb46672d993f821b3e941ec62','dec08':'829333c8ea07dcc7b8e9a9ccf2b67df43f743d2087e00e8299e6c8d38b036645','dec09':'e6e2d560408a6d07f36200ecafea5fd7db99dde52c1f08e918de6f8f1a32a4ec','dec10':'95a0a28d6e2ff31a825ab62a21b6b8b9b30526883014b2bc713fccf76b0553ab'}
+          expected={'kit':'e6665f547f728c7ace047db181d93ee706d4feb9c61e8b9487ae4c0ce25742c3','overlay':'657ceabab2839cfd668be8d5621298d29429e159c4fe793ae5c2729ac702115c','nov9':'0ece8c1bff1a64d1c0bd291f79183c05850d04ce3254d78ab3f451024868dbe9','nov10':'31f1eec306960b685599fa0cd1f4850511836dc15b094c5b17522fe8f48e64e2','nov10schema':'847e907cad21cfb9350653b7504ac0918a81e061d00cf57bfef351133e838370','nov11':'423a7aa0085b435929c4ca885492a8f198e2847b8f740e1cc594f18dd3e44709','nov14':'985d05726ea11b27477f2ba0941078fd0cf122296675db1db216fa71624c2d06','nov15':'a33fc8812df7f17d74bf8cbc84bd923b1f0ec2636df27809855ca668ea1cf4d8','nov29':'a71d682f604bc00bdcbcd7c6ed1279a3bae5526ac994c9fa22c737c580ffbe8d','nov30':'6297c5910c13335d22a9d7c9760c56ce38f9ea36154372533518af8d8b4155a3','dec01':'8e6155b45740e53cef9c21a29a82f6d581d3a9492c883e79499974e1b1946f5a','dec02':'98694ee530eb1708d86e92f1c6516189d0414033cf0a136d9a846878c02e558b','dec03':'83bb97b1a8bfff550d69547fcbb765eddbb0ab09b2083694c63dea951527faba','prune':'e2fb2d01f410c32668a1b388e8e3627717b273c2e3e205f09bbef485bac24e72','dec04':'3acb5190d40157418a639fe4629d1ff78014ac2aa7aa3a7a6cb59f4c1f966ba3','dec05':'336ad0748bf74b3b37ea3106b2e5de09c21a45c87009ab80585e626b15384f55','dec06':'be605473fbafac7b589e84174f6eb32d6277290072208074ddb448ffd271906d','dec07':'691c3c30fb05d71b876787577ee0f815aabeef1fb46672d993f821b3e941ec62','dec08':'829333c8ea07dcc7b8e9a9ccf2b67df43f743d2087e00e8299e6c8d38b036645','dec09':'e6e2d560408a6d07f36200ecafea5fd7db99dde52c1f08e918de6f8f1a32a4ec','dec10':'95a0a28d6e2ff31a825ab62a21b6b8b9b30526883014b2bc713fccf76b0553ab','dec11':'e2893260567e86ff1a012d8a7331d11ea7a7c690a0bec2add01eceeda5528ef9'}
           found={}
           for p in root.glob('*.zip'):
               h=hashlib.sha256(p.read_bytes()).hexdigest()
@@ -192,6 +192,14 @@ jobs:
                   assert len(merged)==len(old)+58,'Dec10 must add exactly58 IDs per codec'
               current=json.loads((site/'gkdaily/content/latest.json').read_text())
               assert current['edition_date']=='2026-12-10' and 'tts_audio_asr_qc_pass' in current['status'],'Dec10 gates failed'
+              prior={name:json.loads((site/'learn/audio'/name).read_text()) for name in ['index.json','index_m.json']}
+              with zipfile.ZipFile(found['dec11']) as z:z.extractall(site)
+              for name,old in prior.items():
+                  merged=json.loads((site/'learn/audio'/name).read_text())
+                  assert all(merged.get(k)==v for k,v in old.items()),'Dec11 would remap old IDs'
+                  assert len(merged)==len(old)+58,'Dec11 must add exactly58 IDs per codec'
+              current=json.loads((site/'gkdaily/content/latest.json').read_text())
+              assert current['edition_date']=='2026-12-11' and 'tts_audio_asr_qc_pass' in current['status'],'Dec11 gates failed'
           for p in site.glob('*.zip'):p.unlink()
           if os.environ['ROLLBACK']=='true':
               shutil.copyfile('/tmp/akn-recovery-kit/rollback-latest.json',site/'gkdaily/content/latest.json')
@@ -211,7 +219,7 @@ jobs:
           page=site/'gkdaily/index.html'
           page.write_text(page.read_text().replace('app.js?v=165','app.js?v=168'))
           worker=site/'gkdaily/sw.js'
-          worker.write_text(worker.read_text().replace('app.js?v=165','app.js?v=168').replace('akn-gkdaily-42-audioBinary','akn-gkdaily-66-audioBinaryDec10') if os.environ['ROLLBACK']!='true' else worker.read_text().replace('app.js?v=165','app.js?v=168').replace('akn-gkdaily-42-audioBinary','akn-gkdaily-48-audioBinaryNov10'))
+          worker.write_text(worker.read_text().replace('app.js?v=165','app.js?v=168').replace('akn-gkdaily-42-audioBinary','akn-gkdaily-67-audioBinaryDec11') if os.environ['ROLLBACK']!='true' else worker.read_text().replace('app.js?v=165','app.js?v=168').replace('akn-gkdaily-42-audioBinary','akn-gkdaily-48-audioBinaryNov10'))
           report=json.load(open('/tmp/audio-package-report.json'))
           assert report['embedded_occurrences']>=(11551 if os.environ['ROLLBACK']=='true' else 10000)
           if os.environ['ROLLBACK']=='true':
