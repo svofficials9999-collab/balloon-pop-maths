@@ -1,0 +1,1134 @@
+{
+ "edition_dir": "/tmp/gk/qctest",
+ "clips": 58,
+ "checks": [
+  "chars_per_second",
+  "ogg_matches_mp3",
+  "sibling_ratio",
+  "asr_coverage"
+ ],
+ "failed": 0,
+ "result": "pass",
+ "items": {
+  "gk_20261216_telangana_1": {
+   "key": "gk_20261216_telangana_1",
+   "lang": "te",
+   "chars": 816,
+   "mp3_s": 64.42,
+   "ogg_s": 64.42,
+   "cps": 12.7,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 812,
+    "length_ratio": 0.995,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_telangana_1__en": {
+   "key": "gk_20261216_telangana_1__en",
+   "lang": "en",
+   "chars": 792,
+   "mp3_s": 60.26,
+   "ogg_s": 60.25,
+   "cps": 13.1,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 797,
+    "length_ratio": 1.006,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_telangana_2": {
+   "key": "gk_20261216_telangana_2",
+   "lang": "te",
+   "chars": 764,
+   "mp3_s": 59.54,
+   "ogg_s": 59.53,
+   "cps": 12.8,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 762,
+    "length_ratio": 0.997,
+    "last_sentence": 0.984
+   },
+   "reasons": [],
+   "sibling_ratio": 1.03,
+   "verdict": "pass"
+  },
+  "gk_20261216_telangana_2__en": {
+   "key": "gk_20261216_telangana_2__en",
+   "lang": "en",
+   "chars": 770,
+   "mp3_s": 61.2,
+   "ogg_s": 61.18,
+   "cps": 12.6,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 754,
+    "length_ratio": 0.979,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 1.03,
+   "verdict": "pass"
+  },
+  "gk_20261216_india_1": {
+   "key": "gk_20261216_india_1",
+   "lang": "te",
+   "chars": 575,
+   "mp3_s": 43.49,
+   "ogg_s": 43.47,
+   "cps": 13.2,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 571,
+    "length_ratio": 0.993,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 1.07,
+   "verdict": "pass"
+  },
+  "gk_20261216_india_1__en": {
+   "key": "gk_20261216_india_1__en",
+   "lang": "en",
+   "chars": 641,
+   "mp3_s": 46.42,
+   "ogg_s": 46.4,
+   "cps": 13.8,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 641,
+    "length_ratio": 1.0,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 1.07,
+   "verdict": "pass"
+  },
+  "gk_20261216_india_2": {
+   "key": "gk_20261216_india_2",
+   "lang": "te",
+   "chars": 538,
+   "mp3_s": 42.72,
+   "ogg_s": 42.73,
+   "cps": 12.6,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 534,
+    "length_ratio": 0.993,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_india_2__en": {
+   "key": "gk_20261216_india_2__en",
+   "lang": "en",
+   "chars": 580,
+   "mp3_s": 40.3,
+   "ogg_s": 40.3,
+   "cps": 14.4,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 568,
+    "length_ratio": 0.979,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_world_1": {
+   "key": "gk_20261216_world_1",
+   "lang": "te",
+   "chars": 636,
+   "mp3_s": 52.66,
+   "ogg_s": 52.66,
+   "cps": 12.1,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 620,
+    "length_ratio": 0.975,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.83,
+   "verdict": "pass"
+  },
+  "gk_20261216_world_1__en": {
+   "key": "gk_20261216_world_1__en",
+   "lang": "en",
+   "chars": 564,
+   "mp3_s": 43.61,
+   "ogg_s": 43.61,
+   "cps": 12.9,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 566,
+    "length_ratio": 1.004,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.83,
+   "verdict": "pass"
+  },
+  "gk_20261216_world_2": {
+   "key": "gk_20261216_world_2",
+   "lang": "te",
+   "chars": 506,
+   "mp3_s": 40.73,
+   "ogg_s": 40.73,
+   "cps": 12.4,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 487,
+    "length_ratio": 0.962,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_world_2__en": {
+   "key": "gk_20261216_world_2__en",
+   "lang": "en",
+   "chars": 485,
+   "mp3_s": 38.23,
+   "ogg_s": 38.24,
+   "cps": 12.7,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 478,
+    "length_ratio": 0.986,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.94,
+   "verdict": "pass"
+  },
+  "gk_20261216_static_1": {
+   "key": "gk_20261216_static_1",
+   "lang": "te",
+   "chars": 488,
+   "mp3_s": 41.09,
+   "ogg_s": 41.09,
+   "cps": 11.9,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 487,
+    "length_ratio": 0.998,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.88,
+   "verdict": "pass"
+  },
+  "gk_20261216_static_1__en": {
+   "key": "gk_20261216_static_1__en",
+   "lang": "en",
+   "chars": 475,
+   "mp3_s": 36.0,
+   "ogg_s": 36.01,
+   "cps": 13.2,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 477,
+    "length_ratio": 1.004,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.88,
+   "verdict": "pass"
+  },
+  "gk_20261216_reading_1": {
+   "key": "gk_20261216_reading_1",
+   "lang": "te",
+   "chars": 871,
+   "mp3_s": 86.11,
+   "ogg_s": 86.12,
+   "cps": 10.1,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 869,
+    "length_ratio": 0.998,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.92,
+   "verdict": "pass"
+  },
+  "gk_20261216_reading_1__en": {
+   "key": "gk_20261216_reading_1__en",
+   "lang": "en",
+   "chars": 819,
+   "mp3_s": 78.86,
+   "ogg_s": 78.87,
+   "cps": 10.4,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 773,
+    "length_ratio": 0.944,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.92,
+   "verdict": "pass"
+  },
+  "gk_20261216_reading_2": {
+   "key": "gk_20261216_reading_2",
+   "lang": "te",
+   "chars": 772,
+   "mp3_s": 75.26,
+   "ogg_s": 75.27,
+   "cps": 10.3,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 757,
+    "length_ratio": 0.981,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.89,
+   "verdict": "pass"
+  },
+  "gk_20261216_reading_2__en": {
+   "key": "gk_20261216_reading_2__en",
+   "lang": "en",
+   "chars": 730,
+   "mp3_s": 66.84,
+   "ogg_s": 66.85,
+   "cps": 10.9,
+   "band": [
+    9.0,
+    17.0
+   ],
+   "asr": {
+    "chars": 699,
+    "length_ratio": 0.958,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "sibling_ratio": 0.89,
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_01": {
+   "key": "gk_20261216_quiz_01",
+   "lang": "te",
+   "chars": 168,
+   "mp3_s": 13.1,
+   "ogg_s": 13.11,
+   "cps": 12.8,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 169,
+    "length_ratio": 1.006,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_01_answer": {
+   "key": "gk_20261216_quiz_01_answer",
+   "lang": "te",
+   "chars": 155,
+   "mp3_s": 12.05,
+   "ogg_s": 12.05,
+   "cps": 12.9,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 154,
+    "length_ratio": 0.994,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_01__en": {
+   "key": "gk_20261216_quiz_01__en",
+   "lang": "en",
+   "chars": 161,
+   "mp3_s": 12.05,
+   "ogg_s": 12.05,
+   "cps": 13.4,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 163,
+    "length_ratio": 1.012,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_01_answer__en": {
+   "key": "gk_20261216_quiz_01_answer__en",
+   "lang": "en",
+   "chars": 156,
+   "mp3_s": 12.24,
+   "ogg_s": 12.25,
+   "cps": 12.7,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 158,
+    "length_ratio": 1.013,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_02": {
+   "key": "gk_20261216_quiz_02",
+   "lang": "te",
+   "chars": 136,
+   "mp3_s": 12.02,
+   "ogg_s": 12.03,
+   "cps": 11.3,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 137,
+    "length_ratio": 1.007,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_02_answer": {
+   "key": "gk_20261216_quiz_02_answer",
+   "lang": "te",
+   "chars": 146,
+   "mp3_s": 13.8,
+   "ogg_s": 13.81,
+   "cps": 10.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 143,
+    "length_ratio": 0.979,
+    "last_sentence": 0.966
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_02__en": {
+   "key": "gk_20261216_quiz_02__en",
+   "lang": "en",
+   "chars": 152,
+   "mp3_s": 12.55,
+   "ogg_s": 12.56,
+   "cps": 12.1,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 153,
+    "length_ratio": 1.007,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_02_answer__en": {
+   "key": "gk_20261216_quiz_02_answer__en",
+   "lang": "en",
+   "chars": 165,
+   "mp3_s": 13.61,
+   "ogg_s": 13.61,
+   "cps": 12.1,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 164,
+    "length_ratio": 0.994,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_03": {
+   "key": "gk_20261216_quiz_03",
+   "lang": "te",
+   "chars": 133,
+   "mp3_s": 14.33,
+   "ogg_s": 14.33,
+   "cps": 9.3,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 128,
+    "length_ratio": 0.962,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_03_answer": {
+   "key": "gk_20261216_quiz_03_answer",
+   "lang": "te",
+   "chars": 142,
+   "mp3_s": 12.89,
+   "ogg_s": 12.89,
+   "cps": 11.0,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 139,
+    "length_ratio": 0.979,
+    "last_sentence": 0.989
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_03__en": {
+   "key": "gk_20261216_quiz_03__en",
+   "lang": "en",
+   "chars": 126,
+   "mp3_s": 13.18,
+   "ogg_s": 13.18,
+   "cps": 9.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 132,
+    "length_ratio": 1.048,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_03_answer__en": {
+   "key": "gk_20261216_quiz_03_answer__en",
+   "lang": "en",
+   "chars": 126,
+   "mp3_s": 11.86,
+   "ogg_s": 11.86,
+   "cps": 10.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 125,
+    "length_ratio": 0.992,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_04": {
+   "key": "gk_20261216_quiz_04",
+   "lang": "te",
+   "chars": 78,
+   "mp3_s": 11.06,
+   "ogg_s": 11.07,
+   "cps": 7.0,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 79,
+    "length_ratio": 1.013,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_04_answer": {
+   "key": "gk_20261216_quiz_04_answer",
+   "lang": "te",
+   "chars": 97,
+   "mp3_s": 11.78,
+   "ogg_s": 11.79,
+   "cps": 8.2,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 96,
+    "length_ratio": 0.99,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_04__en": {
+   "key": "gk_20261216_quiz_04__en",
+   "lang": "en",
+   "chars": 82,
+   "mp3_s": 11.4,
+   "ogg_s": 11.41,
+   "cps": 7.2,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 83,
+    "length_ratio": 1.012,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_04_answer__en": {
+   "key": "gk_20261216_quiz_04_answer__en",
+   "lang": "en",
+   "chars": 102,
+   "mp3_s": 11.62,
+   "ogg_s": 11.62,
+   "cps": 8.8,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 81,
+    "length_ratio": 0.794,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_05": {
+   "key": "gk_20261216_quiz_05",
+   "lang": "te",
+   "chars": 152,
+   "mp3_s": 12.79,
+   "ogg_s": 12.8,
+   "cps": 11.9,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 153,
+    "length_ratio": 1.007,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_05_answer": {
+   "key": "gk_20261216_quiz_05_answer",
+   "lang": "te",
+   "chars": 120,
+   "mp3_s": 10.39,
+   "ogg_s": 10.4,
+   "cps": 11.5,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 119,
+    "length_ratio": 0.992,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_05__en": {
+   "key": "gk_20261216_quiz_05__en",
+   "lang": "en",
+   "chars": 170,
+   "mp3_s": 13.51,
+   "ogg_s": 13.52,
+   "cps": 12.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 170,
+    "length_ratio": 1.0,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_05_answer__en": {
+   "key": "gk_20261216_quiz_05_answer__en",
+   "lang": "en",
+   "chars": 137,
+   "mp3_s": 11.21,
+   "ogg_s": 11.21,
+   "cps": 12.2,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 135,
+    "length_ratio": 0.985,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_06": {
+   "key": "gk_20261216_quiz_06",
+   "lang": "te",
+   "chars": 95,
+   "mp3_s": 8.76,
+   "ogg_s": 8.77,
+   "cps": 10.8,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 98,
+    "length_ratio": 1.032,
+    "last_sentence": 0.971
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_06_answer": {
+   "key": "gk_20261216_quiz_06_answer",
+   "lang": "te",
+   "chars": 117,
+   "mp3_s": 11.23,
+   "ogg_s": 11.24,
+   "cps": 10.4,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 113,
+    "length_ratio": 0.966,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_06__en": {
+   "key": "gk_20261216_quiz_06__en",
+   "lang": "en",
+   "chars": 104,
+   "mp3_s": 8.95,
+   "ogg_s": 8.96,
+   "cps": 11.6,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 105,
+    "length_ratio": 1.01,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_06_answer__en": {
+   "key": "gk_20261216_quiz_06_answer__en",
+   "lang": "en",
+   "chars": 141,
+   "mp3_s": 11.74,
+   "ogg_s": 11.74,
+   "cps": 12.0,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 140,
+    "length_ratio": 0.993,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_07": {
+   "key": "gk_20261216_quiz_07",
+   "lang": "te",
+   "chars": 141,
+   "mp3_s": 13.46,
+   "ogg_s": 13.47,
+   "cps": 10.5,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 144,
+    "length_ratio": 1.021,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_07_answer": {
+   "key": "gk_20261216_quiz_07_answer",
+   "lang": "te",
+   "chars": 115,
+   "mp3_s": 11.26,
+   "ogg_s": 11.26,
+   "cps": 10.2,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 114,
+    "length_ratio": 0.991,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_07__en": {
+   "key": "gk_20261216_quiz_07__en",
+   "lang": "en",
+   "chars": 137,
+   "mp3_s": 13.15,
+   "ogg_s": 13.16,
+   "cps": 10.4,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 108,
+    "length_ratio": 0.788,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_07_answer__en": {
+   "key": "gk_20261216_quiz_07_answer__en",
+   "lang": "en",
+   "chars": 104,
+   "mp3_s": 10.15,
+   "ogg_s": 10.16,
+   "cps": 10.2,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 89,
+    "length_ratio": 0.856,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_08": {
+   "key": "gk_20261216_quiz_08",
+   "lang": "te",
+   "chars": 66,
+   "mp3_s": 7.03,
+   "ogg_s": 7.04,
+   "cps": 9.4,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 66,
+    "length_ratio": 1.0,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_08_answer": {
+   "key": "gk_20261216_quiz_08_answer",
+   "lang": "te",
+   "chars": 122,
+   "mp3_s": 10.99,
+   "ogg_s": 11.0,
+   "cps": 11.1,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 121,
+    "length_ratio": 0.992,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_08__en": {
+   "key": "gk_20261216_quiz_08__en",
+   "lang": "en",
+   "chars": 79,
+   "mp3_s": 7.82,
+   "ogg_s": 7.83,
+   "cps": 10.1,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 80,
+    "length_ratio": 1.013,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_08_answer__en": {
+   "key": "gk_20261216_quiz_08_answer__en",
+   "lang": "en",
+   "chars": 124,
+   "mp3_s": 10.32,
+   "ogg_s": 10.33,
+   "cps": 12.0,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 124,
+    "length_ratio": 1.0,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_09": {
+   "key": "gk_20261216_quiz_09",
+   "lang": "te",
+   "chars": 91,
+   "mp3_s": 7.97,
+   "ogg_s": 7.97,
+   "cps": 11.4,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 90,
+    "length_ratio": 0.989,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_09_answer": {
+   "key": "gk_20261216_quiz_09_answer",
+   "lang": "te",
+   "chars": 114,
+   "mp3_s": 9.5,
+   "ogg_s": 9.51,
+   "cps": 12.0,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 112,
+    "length_ratio": 0.982,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_09__en": {
+   "key": "gk_20261216_quiz_09__en",
+   "lang": "en",
+   "chars": 90,
+   "mp3_s": 8.95,
+   "ogg_s": 8.96,
+   "cps": 10.1,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 91,
+    "length_ratio": 1.011,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_09_answer__en": {
+   "key": "gk_20261216_quiz_09_answer__en",
+   "lang": "en",
+   "chars": 103,
+   "mp3_s": 9.67,
+   "ogg_s": 9.68,
+   "cps": 10.6,
+   "band": [
+    5.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 100,
+    "length_ratio": 0.971,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_10": {
+   "key": "gk_20261216_quiz_10",
+   "lang": "te",
+   "chars": 140,
+   "mp3_s": 12.05,
+   "ogg_s": 12.05,
+   "cps": 11.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 141,
+    "length_ratio": 1.007,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_10_answer": {
+   "key": "gk_20261216_quiz_10_answer",
+   "lang": "te",
+   "chars": 181,
+   "mp3_s": 15.98,
+   "ogg_s": 15.99,
+   "cps": 11.3,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 180,
+    "length_ratio": 0.994,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_10__en": {
+   "key": "gk_20261216_quiz_10__en",
+   "lang": "en",
+   "chars": 169,
+   "mp3_s": 13.46,
+   "ogg_s": 13.47,
+   "cps": 12.6,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 170,
+    "length_ratio": 1.006,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  },
+  "gk_20261216_quiz_10_answer__en": {
+   "key": "gk_20261216_quiz_10_answer__en",
+   "lang": "en",
+   "chars": 190,
+   "mp3_s": 15.17,
+   "ogg_s": 15.17,
+   "cps": 12.5,
+   "band": [
+    8.0,
+    16.0
+   ],
+   "asr": {
+    "chars": 190,
+    "length_ratio": 1.0,
+    "last_sentence": 1.0
+   },
+   "reasons": [],
+   "verdict": "pass"
+  }
+ }
+}
