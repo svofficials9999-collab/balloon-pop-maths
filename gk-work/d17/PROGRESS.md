@@ -15,3 +15,9 @@ REMAINING
 5. Push the zip to balloon-pop-maths main with the PAT askpass (/tmp/ap.sh -> ~/.vault/github-personal-access-token-71e398/password, restore with `tools vault write-file --name 'GitHub Personal Access Token' --key password --return-channel none`).
 6. Edit .github/workflows/recording-pages.yml in the GitHub web UI (config-h browser; PAT has no workflow scope): add the dec17 sha to the expected dict and the dec17 apply block after the repair16 block, then verify the blob sha against the local file. Cancel the duplicate run from the zip push.
 7. Poll CI, verify live latest.json is 2026-12-17, app.js head 2026-12-17, index maps 6343, shards gko34662.., media 200s and CORS, then report to parent.
+
+22:29 update: pack.py ran and BUILT THE ZIP before failing at the media copy (the media dir did not exist in the fresh sandbox).
+- /tmp/gk/out/1-gk-dec17-delta-overlay.zip, 18,199,297 bytes, sha256 b0d1f20020f23470f3a40983675196f49140d5a5d30b830e2fd85b88f0391671
+- out/learn/audio/index.json and index_m.json: 6343 keys each (6285 + 58), max shard 34681
+- out/learn/audio has 40 shard files (20 gko + 20 gkm)
+Do NOT rebuild the zip; only the media snapshot remains before the deploy.
