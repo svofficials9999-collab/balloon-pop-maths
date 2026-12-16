@@ -39,7 +39,7 @@ def band(chars):
     if chars >= LONG:
         return 9.0, 17.0
     if chars >= MID:
-        return 8.0, 16.0
+        return 7.0, 16.0
     return 5.0, 16.0
 
 
